@@ -2,7 +2,7 @@
 
 StrukLens is a web-based AI receipt scanner, interactive bill splitter, and daily expense tracker built for the Mini Hackathon at DevFest Surabaya 2026 (Theme: Everyday Problem Solver with AI). Powered by Gemini 2.5 Flash and hosted on Google Cloud Run, it works with zero login or paywall barriers.
 
-Live Demo: `https://<your-cloud-run-url>.a.run.app`
+Live Demo: `[https://struklens-7gkwgiooia-de.a.run.app](https://struklens-7gkwgiooia-de.a.run.app)`
 
 ## Problem Statement
 
@@ -46,6 +46,3 @@ This application is deployed directly from Google AI Studio to Google Cloud Run 
 
 Author
 Hurian Yahya Tebe - Institut Teknologi Sepuluh Nopember (ITS)
-
-
-Replace `https://<your-cloud-run-url>.a.run.app` in the README once your Cloud Run deployment
