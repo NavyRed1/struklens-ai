@@ -2,7 +2,7 @@
 
 StrukLens is a web-based AI receipt scanner, interactive bill splitter, and daily expense tracker built for the Mini Hackathon at DevFest Surabaya 2026 (Theme: Everyday Problem Solver with AI). Powered by Gemini 2.5 Flash and hosted on Google Cloud Run, it works with zero login or paywall barriers.
 
-Live Demo: `[https://struklens-7gkwgiooia-de.a.run.app](https://struklens-7gkwgiooia-de.a.run.app)`
+**Live Demo:** https://struklens-7gkwgiooia-de.a.run.app
 
 ## Problem Statement
 
@@ -26,23 +26,34 @@ Tracking daily expenses manually is tedious and easily skipped, while splitting 
 ## Running Locally
 
 1. Clone this repository:
-   ```bash
-   git clone [https://github.com/NavyRed1/struklens-ai.git](https://github.com/NavyRed1/struklens-ai.git)
-   cd struklens-ai
-Install dependencies:
 
-Bash
+```bash
+git clone [https://github.com/NavyRed1/struklens-ai.git](https://github.com/NavyRed1/struklens-ai.git)
+cd struklens-ai
+```
+
+2. Install dependencies:
+
+```bash
 npm install
-Set your Gemini API key in .env.local:
+```
 
-Code snippet
+3. Set your Gemini API key in `.env.local`:
+
+```env
 GEMINI_API_KEY=your_api_key_here
-Start the development server:
+```
 
-Bash
+4. Start the development server:
+
+```bash
 npm run dev
-Deployment
+```
+
+## Deployment
+
 This application is deployed directly from Google AI Studio to Google Cloud Run for public access without authentication barriers.
 
-Author
+## Author
+
 Hurian Yahya Tebe - Institut Teknologi Sepuluh Nopember (ITS)
